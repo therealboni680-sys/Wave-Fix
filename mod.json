@@ -1,0 +1,64 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "imes.wavefix",
+	"name": "Wave Fix",
+	"version": "v1.2.5",
+	"developer": "imes",
+	"description": "Fixes the wave gamemode angle being off by ~0.1 degree and less.",
+	"tags": [
+		"gameplay",
+		"enhancement",
+		"bugfix",
+		"cheat"
+	],
+	"links": {
+		"community": "https://discord.gg/E8f6D6XqbW",
+		"source": "https://github.com/ItMe12s/wavefix"
+	},
+	"settings": {
+		"wavefix-title": {
+			"type": "title",
+			"name": "Wave Fix"
+		},
+		"enabled": {
+			"type": "bool",
+			"name": "Enable Wave Fix",
+			"description": "Correct regular and mini wave movement using anchored trajectory projection.",
+			"default": true
+		},
+		"fixMomentum": {
+			"type": "bool",
+			"name": "Fix Momentum",
+			"description": "Also force wave y-velocity to match horizontal speed. May change exit velocity when going into other gamemodes.",
+			"default": false
+		},
+		"visualizer": {
+			"type": "bool",
+			"name": "Show Visualizer",
+			"description": "Draw the ideal wave angle (green ray + text), vanilla physics angle (red ray + text), and vanilla inaccuracy (cyan text) from the player while the mod is active.",
+			"default": false
+		},
+		"debug-title": {
+			"type": "title",
+			"name": "Debugging"
+		},
+		"logging": {
+			"type": "bool",
+			"name": "Enable Debug Logging",
+			"description": "Log corrected wave movement and velocity values.",
+			"default": false
+		},
+		"stateLogging": {
+			"type": "bool",
+			"name": "Enable State Change Logging",
+			"description": "Log wave trail resets, slope state transitions, and teleport events.",
+			"default": false
+		}
+	}
+}
